@@ -61,7 +61,7 @@ namespace CatalogoDeProductos.Controllers
             {
                 _repo.Eliminar(id);
             }
-            return RedirectToAction(nameof(Index)); // Redirección correcta según rúbrica 
+            return RedirectToAction(nameof(Index));
         }
     }
 }
